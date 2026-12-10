@@ -6,7 +6,7 @@ A simple Java application created for the
 Week 11 DevOps CI/CD assignment.
 
 ## Technologies Used
-- Java 17
+- Java 25
 - Maven
 - Git
 - GitHub
